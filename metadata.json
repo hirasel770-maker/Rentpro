@@ -1,0 +1,9 @@
+{
+  "name": "Rentpro ",
+  "description": "A futuristic, mobile-first rent management system with AI-powered insights, automated billing, and a neon-styled UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
